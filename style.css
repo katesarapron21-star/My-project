@@ -7,3 +7,8 @@ h2{
 body{
     background-color: paleturquoise;
 }
+img{
+    width: 25%;
+    height: 400px;
+    margin: 0 auto;
+}
